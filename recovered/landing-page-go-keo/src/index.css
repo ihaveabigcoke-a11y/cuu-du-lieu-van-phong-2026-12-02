@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  --lp-canvas: #F5E9DC;
+  --lp-mat: #EAE0D2;
+  --lp-stage: #1D261B;
+  --lp-stage-deep: #141A12;
+  --lp-stage-card: #253122;
+  --lp-ink: #1D261B;
+  --lp-ink-muted: #34402E;
+  --lp-on-stage: #F5E9DC;
+  --lp-on-stage-muted: #D9D2C5;
+  --lp-pop: #C6D927;
+  --lp-on-pop: #1D261B;
+  --lp-secondary-pop: #F2C94C;
+  --lp-alert: #C4532D;
+  --lp-accent-serif: #7A4B2A;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--lp-canvas);
+    color: var(--lp-ink);
+    scroll-behavior: smooth;
+  }
+}
+
+.btn-graza {
+  border: 2px solid var(--lp-on-pop);
+  box-shadow: 4px 4px 0px var(--lp-ink);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
+}
+.btn-graza:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px var(--lp-ink);
+}
+.btn-graza:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0px var(--lp-ink);
+}
+
+.btn-graza-on-stage {
+  border: 2px solid var(--lp-on-pop);
+  box-shadow: 4px 4px 0px var(--lp-stage-deep);
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+.btn-graza-on-stage:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px var(--lp-stage-deep);
+}
+.btn-graza-on-stage:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0px var(--lp-stage-deep);
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 26s linear infinite;
+}
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .animate-marquee {
+    animation: none !important;
+  }
+}

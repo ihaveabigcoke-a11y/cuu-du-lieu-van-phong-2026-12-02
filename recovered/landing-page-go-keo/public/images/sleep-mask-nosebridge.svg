@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Cross-section diagram comparing flat mask lash pressure and nose light gap against 3D contoured cavity">
+  <rect width="800" height="600" fill="#1D1310" />
+
+  <!-- Top panel: Flat silk mask -->
+  <g transform="translate(64, 56)">
+    <rect width="672" height="220" rx="18" fill="#2B1D19" stroke="#5A4942" stroke-width="2" />
+    <text x="28" y="40" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#E28763">TYPICAL FLAT SLEEP MASK</text>
+
+    <!-- Eye + Eyelash profile -->
+    <path d="M120 148 Q200 105 280 148" fill="none" stroke="#DDD0C5" stroke-width="3" />
+    <circle cx="200" cy="142" r="14" fill="#F0B323" opacity="0.7" />
+    <line x1="214" y1="130" x2="238" y2="112" stroke="#DDD0C5" stroke-width="2.5" />
+
+    <!-- Flat strap pressing directly onto eyelid -->
+    <rect x="110" y="106" width="230" height="14" rx="7" fill="#B8422B" />
+    <text x="370" y="118" font-family="sans-serif" font-size="15" font-weight="700" fill="#FAF6F0">Presses lashes &amp; eyelids</text>
+
+    <!-- Light leak arrow at nose -->
+    <polygon points="355,180 415,152 415,198" fill="#F0B323" opacity="0.32" />
+    <text x="435" y="178" font-family="sans-serif" font-size="15" font-weight="700" fill="#F0B323">Light leaks along nose gap</text>
+  </g>
+
+  <!-- Bottom panel: One-piece 3D molded mask -->
+  <g transform="translate(64, 316)">
+    <rect width="672" height="228" rx="18" fill="#3B2822" stroke="#F0B323" stroke-width="2.5" />
+    <text x="28" y="40" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#F0B323">ONE-PIECE 3D MOLDED CAVITY + NOSE BAFFLE</text>
+
+    <!-- Eye + Eyelash with open clearance -->
+    <path d="M120 156 Q200 113 280 156" fill="none" stroke="#FAF6F0" stroke-width="3" />
+    <circle cx="200" cy="150" r="14" fill="#F0B323" />
+    <line x1="214" y1="138" x2="234" y2="120" stroke="#FAF6F0" stroke-width="2.5" />
+
+    <!-- Domed 3D molded cup clearing eyelashes -->
+    <path d="M110 156 C120 74, 280 74, 290 156" fill="none" stroke="#F0B323" stroke-width="10" stroke-linecap="round" />
+    <path d="M290 156 C305 182, 336 186, 355 170" fill="none" stroke="#F0B323" stroke-width="8" stroke-linecap="round" />
+
+    <text x="385" y="114" font-family="sans-serif" font-size="15" font-weight="700" fill="#FAF6F0">Zero pressure on eyelashes</text>
+    <text x="385" y="140" font-family="sans-serif" font-size="14" fill="#DDD0C5">Blink freely inside recessed foam dome</text>
+    <text x="385" y="176" font-family="sans-serif" font-size="15" font-weight="700" fill="#F0B323">Contoured flap seals nose bridge</text>
+  </g>
+</svg>

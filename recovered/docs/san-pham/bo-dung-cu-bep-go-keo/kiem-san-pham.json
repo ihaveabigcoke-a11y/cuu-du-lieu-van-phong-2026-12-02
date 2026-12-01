@@ -1,0 +1,69 @@
+{
+  "name": "Bo dung cu bep go keo la nho (Small Leaf Acacia Wood Utensil Set, 4-6 pcs)",
+  "supplierUrl": null,
+  "supplierCountry": null,
+  "listingStatus": "not_found",
+  "cost": null,
+  "costCurrency": null,
+  "shipping": null,
+  "shippingCurrency": null,
+  "price": 49.99,
+  "currency": "USD",
+  "minimumOrder": null,
+  "matchType": "unknown",
+  "usRetail": {
+    "low": 14.0,
+    "high": 99.99,
+    "currency": "USD",
+    "sources": [
+      {
+        "seller": "CUVENA (trycuvena.com / Meta Ad Library)",
+        "priceRange": "$49.99 (4 pcs) / $89.99 (7 pcs) / $99.99 (10 pcs)",
+        "observedAt": "2026-11-26",
+        "status": "opened_ad_library"
+      },
+      {
+        "seller": "Woodsen (woodsen.co via Yumi Kato Reviews)",
+        "priceRange": "$99.95 (7 pcs)",
+        "url": "https://www.youtube.com/watch?v=oNS-1nWZ4xA",
+        "observedAt": "2026-10-21",
+        "status": "opened_video"
+      },
+      {
+        "seller": "Sam's Club (via Yumi Kato Reviews)",
+        "priceRange": "$14.98 (3 pcs)",
+        "url": "https://www.youtube.com/watch?v=oNS-1nWZ4xA",
+        "observedAt": "2026-10-21",
+        "status": "opened_video"
+      },
+      {
+        "seller": "Amazon / Walmart (Google Search snippets)",
+        "priceRange": "Amazon $16-$19 (6 pcs), $28-$40 (10-12 pcs); Walmart $14-$32",
+        "observedAt": "2026-11-26",
+        "status": "snippet_not_opened"
+      }
+    ]
+  },
+  "maxLandedForMarkup": 16.66,
+  "visualPayoff": "Tossing melted/worn black plastic spatulas and revealing solid small-leaf acacia utensils cooking smoothly in a nonstick pan without scratching.",
+  "aiFidelityRisks": [
+    "Wood grain and color shifting between shots",
+    "Number of utensils in set changing (4 vs 6 vs 7 pieces)",
+    "Artificial glossy lacquer look instead of matte food-grade mineral oil finish",
+    "Warped edges, splinters, or distorted spatula tips",
+    "Unintended text, brand marks, or logos on handles and kraft box"
+  ],
+  "logisticsFlags": [
+    "bulky"
+  ],
+  "competition": {
+    "activeAdsObserved": 750,
+    "similarReels30d": null,
+    "observedAt": "2026-11-26",
+    "sourceUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=acacia%20wood%20utensil&search_type=keyword_unordered",
+    "note": "Woodsen.co oldest active ad running since 2026-08-07 (111 days). In 97-ad sample: 40 mention microplastics, 21 melts, 18 black plastic. Heavy copycatting including fake Amish/farm widow stories (prohibited by Hermes rules). CUVENA runs only 11/99 ads (~11%) for acacia set since 2026-11-19."
+  },
+  "verdict": "hold",
+  "verdictReason": "Strong US demand signals (Trends 61-100, ~750 active Meta ads, longest ad 111 days, IG #nontoxickitchen Reels up to 4.9M views and high comment intent), WIN score 75.2/100, but coverage is 79.2% (< 80%) and B1/B2 are null due to missing single-listing supplier quote + DDP US shipping. Needs 4-6 pc light set (<600g) landed <= $12-$15 to upgrade to TRY.",
+  "evidenceNotes": "Verified 2026-11-26. Snippets only for wholesale (Alibaba $2.50-$8.00 MOQ 50-500; CJ $4-$10 + $5-$12 US ship -> est. $10-$22 landed). Positioning 4-6 pc light set (~450-600g) at $39.99-$49.99 (3x max landed $13.33-$16.66) avoids bulky >$20 landed trap of 10-pc sets. No utility patent blocking traditional acacia spoons/spatulas; avoid proprietary handle/holder designs. Real sample check (E1) and 1-3 star complaints (cracking, splinters, mold from soaking, chemical lacquer) require strict supplier QC."
+}

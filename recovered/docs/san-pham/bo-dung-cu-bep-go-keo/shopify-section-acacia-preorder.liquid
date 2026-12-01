@@ -1,0 +1,375 @@
+{% comment %}
+  Acacia Kitchen Goods — Online Store 2.0 Section
+  Supports Pre-Order ($0 Today / Payment Mandate), Waitlist, or Direct Ship
+{% endcomment %}
+
+<section id="shopify-section-{{ section.id }}" class="acacia-dtc-section">
+  <style>
+    #shopify-section-{{ section.id }} {
+      --surface-porcelain: #FFFFFF;
+      --surface-limestone: #F5F4F0;
+      --ink-primary: #161614;
+      --ink-secondary: #57554E;
+      --accent-acacia: #7A4B2A;
+      --cta-evergreen: #1E3A2F;
+      --cta-evergreen-hover: #142921;
+      --hairline: #E4E2DC;
+      --hairline-strong: #CECBC2;
+      background: var(--surface-porcelain);
+      color: var(--ink-primary);
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    #shopify-section-{{ section.id }} * {
+      box-sizing: border-box;
+    }
+
+    #shopify-section-{{ section.id }} .acacia-wrap {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+
+    #shopify-section-{{ section.id }} .acacia-hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 48px;
+      align-items: start;
+    }
+
+    #shopify-section-{{ section.id }} .acacia-media {
+      background: var(--surface-limestone);
+      border: 1px solid var(--hairline);
+      padding: 24px;
+      min-height: 440px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #shopify-section-{{ section.id }} .acacia-media img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    #shopify-section-{{ section.id }} .acacia-placeholder-note {
+      font-size: 13px;
+      color: var(--ink-secondary);
+      text-align: center;
+      padding: 24px 12px;
+    }
+
+    #shopify-section-{{ section.id }} .acacia-tag {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent-acacia);
+      margin-bottom: 10px;
+    }
+
+    #shopify-section-{{ section.id }} .acacia-title {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: clamp(30px, 3.4vw, 42px);
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      margin: 0 0 14px;
+    }
+
+    #shopify-section-{{ section.id }} .acacia-sub {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--ink-secondary);
+      margin: 0 0 20px;
+      max-width: 52ch;
+    }
+
+    #shopify-section-{{ section.id }} .acacia-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      padding-bottom: 18px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    #shopify-section-{{ section.id }} .acacia-price {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 28px;
+      font-weight: 500;
+    }
+
+    #shopify-section-{{ section.id }} .acacia-ship-meta {
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    #shopify-section-{{ section.id }} .acacia-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 54px;
+      padding: 16px 24px;
+      background: var(--cta-evergreen);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 15.5px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+    }
+
+    #shopify-section-{{ section.id }} .acacia-cta-btn:hover {
+      background: var(--cta-evergreen-hover);
+    }
+
+    #shopify-section-{{ section.id }} .acacia-disclosure {
+      margin-top: 12px;
+      padding-left: 12px;
+      border-left: 2px solid var(--accent-acacia);
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+    }
+
+    #shopify-section-{{ section.id }} .acacia-ledger {
+      margin-top: 48px;
+      border-top: 1px solid var(--hairline-strong);
+      padding-top: 32px;
+    }
+
+    #shopify-section-{{ section.id }} .acacia-ledger h2 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 26px;
+      font-weight: 500;
+      margin: 0 0 18px;
+    }
+
+    #shopify-section-{{ section.id }} .acacia-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    #shopify-section-{{ section.id }} .acacia-table th,
+    #shopify-section-{{ section.id }} .acacia-table td {
+      text-align: left;
+      padding: 14px 12px;
+      border-bottom: 1px solid var(--hairline);
+      font-size: 14.5px;
+    }
+
+    #shopify-section-{{ section.id }} .acacia-table th {
+      font-size: 13px;
+      color: var(--ink-secondary);
+      border-bottom: 1px solid var(--hairline-strong);
+    }
+
+    @media (max-width: 900px) {
+      #shopify-section-{{ section.id }} .acacia-hero {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      #shopify-section-{{ section.id }} .acacia-wrap {
+        padding: 28px 16px 44px;
+      }
+    }
+  </style>
+
+  <div class="acacia-wrap">
+    <div class="acacia-hero">
+      <div class="acacia-media">
+        {% if section.settings.hero_image != blank %}
+          {{ section.settings.hero_image | image_url: width: 1200 | image_tag: loading: 'eager', alt: section.settings.heading }}
+        {% else %}
+          <div class="acacia-placeholder-note">
+            Upload verified supplier product photography in Shopify Theme Editor before publishing.
+          </div>
+        {% endif %}
+      </div>
+
+      <div>
+        <span class="acacia-tag">
+          {% case section.settings.fulfillment_mode %}
+            {% when 'preorder' %}Batch 1 Pre-Order, $0 charged today
+            {% when 'waitlist' %}Waitlist open, no card required
+            {% else %}In stock, direct fulfillment
+          {% endcase %}
+        </span>
+
+        <h1 class="acacia-title">{{ section.settings.heading | escape }}</h1>
+        <p class="acacia-sub">{{ section.settings.subtitle | escape }}</p>
+
+        <div class="acacia-price-row">
+          <span class="acacia-price">{{ section.settings.price_text | escape }}</span>
+          <span class="acacia-ship-meta">{{ section.settings.ship_window | escape }}</span>
+        </div>
+
+        {% if section.settings.product != blank %}
+          {% assign target_product = section.settings.product %}
+          {% form 'product', target_product %}
+            <input type="hidden" name="id" value="{{ target_product.selected_or_first_available_variant.id }}" />
+            <button type="submit" class="acacia-cta-btn">
+              {{ section.settings.cta_label | escape }}
+            </button>
+          {% endform %}
+        {% else %}
+          <a href="{{ section.settings.cta_url | default: '#shopify-section-' | append: section.id }}" class="acacia-cta-btn">
+            {{ section.settings.cta_label | escape }}
+          </a>
+        {% endif %}
+
+        {% if section.settings.fulfillment_mode != 'direct' %}
+          <div class="acacia-disclosure">
+            <strong>FTC 30-Day Rule Notice:</strong> {{ section.settings.ftc_notice | escape }}
+          </div>
+        {% endif %}
+      </div>
+    </div>
+
+    {% if section.blocks.size > 0 %}
+      <div class="acacia-ledger">
+        <h2>What is inside the set</h2>
+        <table class="acacia-table">
+          <thead>
+            <tr>
+              <th>Piece</th>
+              <th>Primary use</th>
+              <th>Dimensions</th>
+              <th>Weight</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for block in section.blocks %}
+              <tr {{ block.shopify_attributes }}>
+                <td><strong>{{ block.settings.piece_name | escape }}</strong></td>
+                <td>{{ block.settings.piece_role | escape }}</td>
+                <td>{{ block.settings.piece_dimensions | escape }}</td>
+                <td>{{ block.settings.piece_weight | escape }}</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Acacia Pre-Order Hero",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "select",
+      "id": "fulfillment_mode",
+      "label": "Fulfillment test mode",
+      "default": "preorder",
+      "options": [
+        { "value": "preorder", "label": "Mode A: Pre-Order ($0 today)" },
+        { "value": "waitlist", "label": "Mode B: Waitlist (email only)" },
+        { "value": "direct", "label": "Mode C: Track 1 Direct ship" }
+      ]
+    },
+    {
+      "type": "product",
+      "id": "product",
+      "label": "Linked Shopify product"
+    },
+    {
+      "type": "image_picker",
+      "id": "hero_image",
+      "label": "Verified studio image (real sample)"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Product heading",
+      "default": "Four essential acacia utensils"
+    },
+    {
+      "type": "textarea",
+      "id": "subtitle",
+      "label": "Product summary",
+      "default": "Carved from solid small-leaf acacia wood and finished solely with food-grade mineral oil. Gentle on non-stick skillets without plastic melt."
+    },
+    {
+      "type": "text",
+      "id": "price_text",
+      "label": "Display price",
+      "default": "$49.99"
+    },
+    {
+      "type": "text",
+      "id": "ship_window",
+      "label": "Estimated shipping window",
+      "default": "Estimated delivery: 6-8 weeks from Batch 1 close"
+    },
+    {
+      "type": "text",
+      "id": "cta_label",
+      "label": "Primary CTA button text",
+      "default": "Reserve Batch 1 ($0 charged today)"
+    },
+    {
+      "type": "url",
+      "id": "cta_url",
+      "label": "Fallback CTA link (if no product linked)"
+    },
+    {
+      "type": "textarea",
+      "id": "ftc_notice",
+      "label": "FTC 30-Day Rule disclosure",
+      "default": "Card vaulted via Shopify Payment Mandate with $0 charged today and billed only when Batch 1 ships (6-8 weeks from batch close). Delays receive immediate notice and 1-click free cancellation."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "utensil",
+      "name": "Utensil piece",
+      "limit": 6,
+      "settings": [
+        {
+          "type": "text",
+          "id": "piece_name",
+          "label": "Piece name",
+          "default": "Flat Turner"
+        },
+        {
+          "type": "text",
+          "id": "piece_role",
+          "label": "Primary use",
+          "default": "Flipping eggs, pancakes, and fish fillets cleanly"
+        },
+        {
+          "type": "text",
+          "id": "piece_dimensions",
+          "label": "Verified dimensions",
+          "default": "Pending factory sample verification"
+        },
+        {
+          "type": "text",
+          "id": "piece_weight",
+          "label": "Verified weight",
+          "default": "Pending scale check"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Acacia Pre-Order Hero",
+      "blocks": [
+        { "type": "utensil", "settings": { "piece_name": "1. Flat Turner", "piece_role": "Flipping eggs, pancakes, fish fillets, and smash burgers" } },
+        { "type": "utensil", "settings": { "piece_name": "2. Angled Wok Spatula", "piece_role": "Sweeping curved pan corners for stir-fries" } },
+        { "type": "utensil", "settings": { "piece_name": "3. Slotted Spoon", "piece_role": "Lifting pasta and dumplings while draining liquid" } },
+        { "type": "utensil", "settings": { "piece_name": "4. Deep Ladle", "piece_role": "Portioning broths, stews, and sauces smoothly" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

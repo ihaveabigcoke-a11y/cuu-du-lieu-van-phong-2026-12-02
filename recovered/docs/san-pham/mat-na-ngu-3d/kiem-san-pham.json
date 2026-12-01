@@ -1,0 +1,46 @@
+{
+  "name": "Mặt nạ ngủ 3D hốc mắt sâu đúc liền khối (set túi lụa + nút tai)",
+  "supplierUrl": null,
+  "supplierCountry": "CN",
+  "listingStatus": "not_found",
+  "cost": null,
+  "costCurrency": null,
+  "shipping": null,
+  "shippingCurrency": null,
+  "price": 29.99,
+  "currency": "USD",
+  "minimumOrder": null,
+  "matchType": "unknown",
+  "usRetail": {
+    "low": 12.0,
+    "high": 75.0,
+    "currency": "USD",
+    "sources": [
+      "https://mantasleep.com",
+      "https://www.target.com",
+      "https://www.amazon.com"
+    ],
+    "note": "Giá tham khảo Mỹ (26/11/2026): Manta Classic ~$39, Manta Silk ~$75 (mantasleep.com), Target (Loop/Therabody) $39.99–$79.99 (target.com), Amazon/Target bản memory foam 3D phổ thông $12–$25 (amazon.com), Amazon YIVIEW 3-pack $11.99 (trích Reddit r/nursing 2023-01-10, đã mở 26/11/2026)."
+  },
+  "maxLandedForMarkup": 9.99,
+  "visualPayoff": "Đèn phòng bật sáng hoặc nắng gắt chiếu thẳng mặt nhưng bên trong hốc mắt vẫn tối 100%, chớp mắt không chạm mi",
+  "aiFidelityRisks": [
+    "Méo dây đeo sau đầu hoặc lệch sống mũi khi nằm nghiêng",
+    "Lọt logo giả trên túi đựng hoặc nút tai",
+    "Biến dạng hốc mắt 3D nếu thiếu ảnh NCC cố định (tránh lỗi G3)"
+  ],
+  "logisticsFlags": [
+    "ipRisk",
+    "brandRisk"
+  ],
+  "competition": {
+    "activeAdsObserved": 1400,
+    "similarReels30d": null,
+    "observedAt": "2026-11-26",
+    "sourceUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=blackout%20sleep%20mask&search_type=keyword_unordered",
+    "note": "Đã mở 26/11/2026: Meta Ad Library US Active cho 'blackout sleep mask' đạt ~1.400 kết quả (gồm Manta Sleep, Dore & Rose và nhóm page Avernio chạy >8 tuần từ 27/04/2026); '3d sleep mask' ra ~27.000 nhưng lẫn nhiều kết quả không liên quan do keyword_unordered. IG #sleepmask công khai có 992K reels (grid phổ biến không ghi ngày đủ 30 ngày nên similarReels30d = null); đọc 5 bài gồm @domteamwork (311K views mặt nạ 3D Mimori), @amiahkailee (114K), @joseshortytorres (18.1K + 1 reel tag @mantasleep 212K), @jessicanaziri (31.4K, 6/13 cmt hỏi mua, mẫu có loa), @blissybrand (4.979). Trends US 5 năm (21/11/2021–22/11/2026) đỉnh 100 tháng 05/2026, nền T7–11/2026 là 7–13 (T11 là 8)."
+  },
+  "verdict": "hold",
+  "verdictReason": "Nhóm F + D1 đã mở xong (26/11/2026, độ phủ WIN 79,2%, 64,6/100), nhưng đang thiếu báo giá listing đơn (B1/B2) và ảnh thật NCC xác nhận hốc đúc liền khối né patent Manta.",
+  "evidenceNotes": "Đã mở Nhóm F + D1 ngày 26/11/2026 (chi tiết tại thi-truong-nhom-f.md): Google Trends US 5 năm (21/11/2021–22/11/2026) gần 0 tới 10/2025, đỉnh T4–6/2026 (3d sleep mask 99–100, blackout sleep mask 51–53), T7–11/2026 lùi về 7–13 (giữa/cuối 11/2026: 8), Rising: silk sleep mask (+400%), mzoo (+70%–80%), manta silk sleep mask (Breakout). Meta Ad Library US Active: blackout sleep mask ~1.400 ads; 3d sleep mask ~27.000 (nhiễu keyword_unordered). IG #sleepmask: 992K reels. YouTube: Manta 72.8K–82.6K views; 3D phổ thông 775–859 views. Reddit đã mở 26/11/2026: r/nursing (2023-01-10) 'So much light leaks in around my nose.' & cảnh báo YIVIEW 3-pack $11.99; r/sleep (2024-07-11) 'Instagram brands... feed me annoying and unreliable ads'. NCC Alibaba/CJ vẫn chưa mở listing đơn nên cost/shipping/minimumOrder giữ null. Patent Manta Sleep, LLC: USD861,771 (2019) & US 12,016,800 B2 (2024)."
+}

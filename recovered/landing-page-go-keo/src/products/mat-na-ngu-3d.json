@@ -1,0 +1,270 @@
+{
+  "slug": "mat-na-ngu-3d",
+  "shortName": "3D Sleep Mask Set",
+  "brandMark": "BLACKOUT",
+  "brandSub": "SLEEP ESSENTIALS",
+  "pageTitle": "BLACKOUT* — One-Piece 3D Contoured Sleep Mask Set",
+  "defaultTheme": "caraway-warm",
+  "defaultMode": "direct",
+  "shopifyStoreDomain": null,
+  "hero": {
+    "badge": "TRACK 1 LIGHTWEIGHT · 15-40G MOLDED 3D",
+    "headlinePrefix": "Zero light leak,",
+    "headlineItalic": "even on",
+    "headlineSuffix": "your side.",
+    "subcopy": "One-piece molded memory foam eye cavities keep eyelids and lashes completely untouched while a contoured nose-bridge baffle seals morning sunlight and shift-work room glare.",
+    "secondaryCta": "Inspect 4 design details",
+    "stats": [
+      { "label": "WEIGHT", "value": "15-40g Featherlight" },
+      { "label": "CUPS", "value": "One-Piece Molded" },
+      { "label": "BUNDLE", "value": "Mask + Pouch + Earplugs" }
+    ],
+    "mainImage": "/images/sleep-mask-3d-hero.svg",
+    "mainImageAlt": "Concept diagram of one-piece molded 3D deep eye-cup sleep mask with silk pouch and earplugs",
+    "mainCardCaption": "Complete Travel & Sleep Set",
+    "insetImage": "/images/sleep-mask-nosebridge.svg",
+    "insetImageAlt": "Cutaway diagram showing contoured nose bridge seal and lash clearance",
+    "insetLabel": "ZERO LASH PRESSURE DIAGRAM"
+  },
+  "marquee": [
+    "ONE-PIECE MOLDED 3D CUPS",
+    "CONTOURED NOSE-BRIDGE BAFFLE",
+    "SLIM SIDE-SLEEPER STRAP",
+    "BREATHABLE MODAL LINING",
+    "INCLUDES SILK POUCH & EARPLUGS",
+    "TRACK 1 DIRECT SHIP (15-40G)"
+  ],
+  "buyBox": {
+    "conceptBadge": "CONCEPT DIAGRAM · WAIT NCC SAMPLE",
+    "titleRegular": "One-Piece 3D",
+    "titleItalic": "Blackout Mask Set",
+    "description": "Designed around real side-sleeper and night-shift complaints: no harsh strap tightening to plug nose gaps, no flat fabric crushing eyelashes, and zero detachable velcro eye rings.",
+    "bullets": [
+      "Molded deep eye domes leave space to blink freely",
+      "Integrated nose-bridge flap seals out streetlamps & dawn light",
+      "Includes matching silk storage pouch and soft earplug pair"
+    ],
+    "accordions": [
+      {
+        "id": "box",
+        "title": "What is included in the travel kit",
+        "body": "One unbranded one-piece molded 3D blackout mask (memory foam wrapped in breathable modal/silk-feel fabric), one silk drawstring pouch, and one pair of soft foam earplugs."
+      },
+      {
+        "id": "side",
+        "title": "Side-sleeper & nose-bridge fit",
+        "body": "Low-profile temple wings taper cleanly into an adjustable strap so there are no rigid plastic buckles digging against your pillow. Adjustable strap covers adult head sizes without over-tightening."
+      },
+      {
+        "id": "care",
+        "title": "Honest care & realistic expectations",
+        "body": "Hand-wash gently in cool water and air-dry flat to preserve molded foam density (never machine-wash). Not a medical sleep-disorder treatment; stomach sleepers pressing straight into firm pillows may still feel edge contact."
+      }
+    ],
+    "variants": [
+      {
+        "id": "single",
+        "badge": "RECOMMENDED",
+        "title": "Single Travel Kit",
+        "subtitle": "$29.99 · Mask + Pouch + Plugs",
+        "price": "$29.99",
+        "shopifyVariantId": null
+      },
+      {
+        "id": "duo",
+        "badge": "2-PACK",
+        "title": "Couple / Shift Duo",
+        "subtitle": "$49.99 · Two complete kits",
+        "price": "$49.99",
+        "shopifyVariantId": null
+      }
+    ],
+    "disclosures": {
+      "preorder": {
+        "badge": "BATCH TEST PRE-ORDER · $0 TODAY",
+        "priceContext": "pay $0 today · custom batch test",
+        "ctaLabel": "Reserve Batch 1 ($0 charged today)",
+        "mobileCta": "Reserve ($0)",
+        "mobileSub": "$0 today · Batch 1",
+        "title": "Shopify Payment Mandate (Mode A)",
+        "body": "Your card is vaulted securely with $0 charged today and billed {PRICE} only when Batch 1 clears quality check and ships. Cancel free in 1 click anytime."
+      },
+      "waitlist": {
+        "badge": "WAITLIST OPEN · NO CARD NEEDED",
+        "priceContext": "target price · free priority spot",
+        "ctaLabel": "Join Batch 1 waitlist",
+        "mobileCta": "Join waitlist",
+        "mobileSub": "no card needed",
+        "title": "Waitlist Disclosure (Mode B)",
+        "body": "Leave your email for priority notice with zero card commitment when verified factory samples clear inspection."
+      },
+      "direct": {
+        "badge": "TRACK 1 DIRECT SHIP · 15-40G",
+        "priceContext": "ships in 6-12 business days",
+        "ctaLabel": "Order {SET} ({PRICE})",
+        "mobileCta": "Order now",
+        "mobileSub": "6-12 days ship",
+        "title": "Track 1 Lightweight Fulfillment",
+        "body": "At 15-40g boxed weight, single-unit fulfillment ships directly without waiting for ocean-freight pre-order batches. Verify exact one-piece mold photos from NCC before turning ads on."
+      }
+    }
+  },
+  "gallery": [
+    {
+      "id": "mask-hero",
+      "src": "/images/sleep-mask-3d-hero.svg",
+      "alt": "Concept diagram of one-piece 3D molded blackout sleep mask set",
+      "shortLabel": "Full Kit",
+      "label": "3D Mask + Pouch + Earplugs",
+      "caption": "Concept diagram awaiting unbranded supplier sample photography"
+    },
+    {
+      "id": "mask-cutaway",
+      "src": "/images/sleep-mask-nosebridge.svg",
+      "alt": "Side cutaway comparing flat mask pressure vs 3D contoured eye cavity",
+      "shortLabel": "Cutaway",
+      "label": "3D Eye Cavity Diagram",
+      "caption": "Shows lash clearance and integrated nose-bridge light seal"
+    },
+    {
+      "id": "mask-hero-2",
+      "src": "/images/sleep-mask-3d-hero.svg",
+      "alt": "Silk pouch and foam earplugs included with 3D blackout mask",
+      "shortLabel": "Travel Kit",
+      "label": "Travel Pouch & Plugs",
+      "caption": "Separates this complete $29.99 kit from bare bulk packs"
+    },
+    {
+      "id": "mask-cutaway-2",
+      "src": "/images/sleep-mask-nosebridge.svg",
+      "alt": "Nose bridge light seal profile",
+      "shortLabel": "Nose Seal",
+      "label": "Nose-Bridge Seal",
+      "caption": "Reduces top and bottom gap glare without crushing eyeballs"
+    }
+  ],
+  "showcaseSection": {
+    "wordmarkLead": "BLACKOUT",
+    "wordmarkAccent": "SLEEP KIT",
+    "subhead": "Built to eliminate the two biggest reasons people toss cheap sleep masks in a drawer: crushed eyelashes and bright light slipping beside the nose.",
+    "countLabel": "4 CORE DETAILS / ONE-PIECE MOLD (NO DETACHABLE RINGS)",
+    "cards": [
+      {
+        "num": "01",
+        "tag": "LASH SPACE",
+        "name": "Deep 3D Eye Domes",
+        "image": "/images/sleep-mask-3d-hero.svg",
+        "role": "Molded recessed cavities let eyelids blink naturally without rubbing fabric or eye makeup.",
+        "spec": "ONE-PIECE FOAM MOLD"
+      },
+      {
+        "num": "02",
+        "tag": "LIGHT SEAL",
+        "name": "Nose-Bridge Baffle",
+        "image": "/images/sleep-mask-nosebridge.svg",
+        "role": "Tapered center flap hugs the nose bridge cleanly without cranking head strap tension.",
+        "spec": "ADDRESSES DAYLIGHT LEAK"
+      },
+      {
+        "num": "03",
+        "tag": "SIDE SLEEP",
+        "name": "Low-Profile Strap",
+        "image": "/images/sleep-mask-3d-hero.svg",
+        "role": "Slim temple profile sits smoothly against pillows without hard detachable cup edges.",
+        "spec": "WEIGHT: EST. 15-40G"
+      },
+      {
+        "num": "04",
+        "tag": "TRAVEL SET",
+        "name": "Silk Pouch & Earplugs",
+        "image": "/images/sleep-mask-nosebridge.svg",
+        "role": "Packed with a matching carry pouch and soft earplug pair for flights and night-shift rest.",
+        "spec": "FULL 3-ITEM KIT ($29.99)"
+      }
+    ]
+  },
+  "comparisonSection": {
+    "beforeSrc": "/images/sleep-mask-nosebridge.svg",
+    "afterSrc": "/images/sleep-mask-3d-hero.svg",
+    "beforeAlt": "Cross-section diagram showing flat mask lash pressure and nose light leak",
+    "afterAlt": "One-piece 3D contoured blackout mask diagram with recessed eye domes",
+    "beforeLabel": "Flat mask problem",
+    "afterLabel": "One-piece 3D solution",
+    "sliderCaption": "DRAG DIVIDER OR PRESS LEFT/RIGHT KEYS TO COMPARE FLAT MASK GAP VS. 3D MOLDED CAVITY",
+    "eyebrow": "REAL BUYER COMPLAINTS / ZERO OVERCLAIM",
+    "headlinePrefix": "Why flat masks fail",
+    "headlineItalic": "night-shift",
+    "headlineSuffix": "and side sleepers",
+    "body": "Pulling a flat cloth band tight enough to block nose light presses straight onto your eyelids. Deep molded eye domes separate the light seal from your lashes.",
+    "leftTitle": "Flat fabric & cheap masks",
+    "leftBullets": [
+      "Light sneaks in around the upper nose bridge.",
+      "Fabric presses flat against eyelashes when blinking.",
+      "Hard plastic seams dig into temples on a pillow."
+    ],
+    "rightTitle": "One-piece 3D kit",
+    "rightBullets": [
+      "Contoured nose flap blocks ambient bedroom glare.",
+      "Deep recessed cups give full blink clearance.",
+      "Featherlight 15-40g travel kit with pouch & earplugs."
+    ]
+  },
+  "ftcTimeline": {
+    "eyebrow": "OPTIONAL BATCH TEST",
+    "headlinePrefix": "How Batch 1 Pre-Order & the",
+    "headlineItalic": "FTC 30-Day Rule work",
+    "subPreorder": "Switch to Track 1 Direct Ship unless ordering a custom private-label factory batch.",
+    "subWaitlist": "Collect email demand cleanly before locking custom packaging MOQ.",
+    "steps": [
+      {
+        "num": "01",
+        "titlePreorder": "Reserve at $0 today",
+        "titleWaitlist": "Join waitlist with email",
+        "bodyPreorder": "Payment saved via Shopify Payment Mandate with $0 collected until inspection clears.",
+        "bodyWaitlist": "Zero card input required while sample quality is checked."
+      },
+      {
+        "num": "02",
+        "titlePreorder": "Demand check window",
+        "bodyPreorder": "Proceeds only if sample verification and demand targets pass."
+      },
+      {
+        "num": "03",
+        "titlePreorder": "Clear ship window (FTC protected)",
+        "bodyPreorder": "Explicit ship dates emailed on confirmation with 1-click free cancellation for any delay."
+      }
+    ]
+  },
+  "careSection": {
+    "headline": "Four simple habits for memory foam masks",
+    "tag": "COOL HAND WASH · AIR DRY FLAT",
+    "items": [
+      { "icon": "droplets", "title": "Cool hand wash", "desc": "Rinse lightly with mild soap and cool water every 1-2 weeks." },
+      { "icon": "package", "title": "Never wring or twist", "desc": "Press gently in a towel instead of twisting the molded foam domes." },
+      { "icon": "shield", "title": "Air dry flat", "desc": "Skip dryers and direct heaters to keep elastic strap tension even." },
+      { "icon": "flame", "title": "Store in silk pouch", "desc": "Tuck inside the carry pouch so dust stays off the inner lining." }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "1. Does this mask press against eyelashes or eye makeup?",
+      "a": "No. The deeply contoured 3D eye domes elevate the lining away from your eyelids so you can blink comfortably inside the cavity."
+    },
+    {
+      "q": "2. How is this different from masks with detachable velcro eye rings?",
+      "a": "Everything is molded as one smooth continuous piece — there are no detachable velcro C-rings shifting on your face or peeling edges against a pillow."
+    },
+    {
+      "q": "3. Can it still slip or feel snug if I sleep face-down?",
+      "a": "Side sleeping works comfortably for most people thanks to slim edges, though sleeping face-down directly into a firm pillow will still put pressure against the mask shell."
+    },
+    {
+      "q": "4. How do I wash it without ruining the foam?",
+      "a": "Hand wash gently in cool water with mild soap, pat dry with a towel without wringing, and let it air-dry flat."
+    },
+    {
+      "q": "5. Is this a medical device for insomnia or sleep disorders?",
+      "a": "No. It is a physical light-blocking sleep accessory with earplugs and carry pouch, not a medical treatment."
+    }
+  ]
+}

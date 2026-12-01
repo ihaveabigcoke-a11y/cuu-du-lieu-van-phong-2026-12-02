@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="One-piece molded 3D deep eye-cup sleep mask set with silk pouch and earplugs">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F1EA" />
+      <stop offset="100%" stop-color="#E6DACB" />
+    </linearGradient>
+    <linearGradient id="maskBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B2B26" />
+      <stop offset="100%" stop-color="#1E1411" />
+    </linearGradient>
+    <radialGradient id="cupShadow" cx="50%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#120C0A" />
+      <stop offset="100%" stop-color="#2E201C" />
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgGrad)" />
+  <circle cx="660" cy="120" r="160" fill="#DFD1C0" opacity="0.45" />
+
+  <!-- Slim side-sleeper head strap behind mask -->
+  <path d="M128 248 C92 252, 86 296, 128 302 L652 302 C694 296, 688 252, 652 248" fill="none" stroke="#5A4942" stroke-width="18" stroke-linecap="round" />
+
+  <!-- One-piece molded 3D sleep mask shell (NOT detachable C-cups) -->
+  <path d="M148 228
+           C166 178, 250 162, 326 184
+           C362 195, 382 214, 400 214
+           C418 214, 438 195, 474 184
+           C550 162, 634 178, 652 228
+           C666 268, 650 326, 594 344
+           C536 362, 464 352, 430 322
+           C414 308, 386 308, 370 322
+           C336 352, 264 362, 206 344
+           C150 326, 134 268, 148 228 Z"
+        fill="url(#maskBody)" stroke="#16100E" stroke-width="4" />
+
+  <!-- Contoured Molded Deep Eye Cavities (zero lash contact) -->
+  <ellipse cx="272" cy="262" rx="78" ry="52" fill="url(#cupShadow)" stroke="#5A4942" stroke-width="2.5" />
+  <ellipse cx="528" cy="262" rx="78" ry="52" fill="url(#cupShadow)" stroke="#5A4942" stroke-width="2.5" />
+
+  <!-- Integrated Nose-Bridge Light-Block Baffle -->
+  <path d="M362 292 C382 262, 418 262, 438 292 C424 328, 376 328, 362 292 Z" fill="#2A1E1A" stroke="#7A655D" stroke-width="2" />
+
+  <!-- Callout badges -->
+  <g font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#231815">
+    <line x1="272" y1="210" x2="272" y2="128" stroke="#231815" stroke-width="1.5" stroke-dasharray="4 4" />
+    <rect x="132" y="92" width="278" height="32" rx="16" fill="#F0B323" stroke="#231815" stroke-width="2" />
+    <text x="271" y="113" text-anchor="middle">ONE-PIECE MOLDED 3D EYE CUPS</text>
+
+    <line x1="400" y1="322" x2="400" y2="402" stroke="#231815" stroke-width="1.5" stroke-dasharray="4 4" />
+    <rect x="270" y="402" width="260" height="32" rx="16" fill="#FFFFFF" stroke="#231815" stroke-width="2" />
+    <text x="400" y="423" text-anchor="middle">NOSE-BRIDGE LIGHT SEAL</text>
+  </g>
+
+  <!-- Silk Travel Pouch + Foam Earplugs Set Included -->
+  <g transform="translate(110, 468)">
+    <rect x="0" y="0" width="236" height="84" rx="14" fill="#ECE3D7" stroke="#231815" stroke-width="2" />
+    <path d="M18 24 L92 24 L92 66 L18 66 Z" fill="#D4C2AF" stroke="#231815" stroke-width="2" />
+    <path d="M18 24 Q55 38 92 24" fill="none" stroke="#231815" stroke-width="2" />
+    <text x="110" y="38" font-family="sans-serif" font-size="14" font-weight="700" fill="#231815">Silk Travel Pouch</text>
+    <text x="110" y="57" font-family="ui-monospace, monospace" font-size="11" fill="#5A4942">INCLUDED IN SET</text>
+  </g>
+
+  <g transform="translate(454, 468)">
+    <rect x="0" y="0" width="236" height="84" rx="14" fill="#ECE3D7" stroke="#231815" stroke-width="2" />
+    <rect x="26" y="24" width="16" height="34" rx="8" fill="#E28763" stroke="#231815" stroke-width="2" />
+    <rect x="52" y="24" width="16" height="34" rx="8" fill="#E28763" stroke="#231815" stroke-width="2" />
+    <text x="88" y="38" font-family="sans-serif" font-size="14" font-weight="700" fill="#231815">Noise Earplug Pair</text>
+    <text x="88" y="57" font-family="ui-monospace, monospace" font-size="11" fill="#5A4942">INCLUDED IN SET</text>
+  </g>
+</svg>

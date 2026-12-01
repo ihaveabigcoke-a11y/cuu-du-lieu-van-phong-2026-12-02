@@ -1,0 +1,1519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Four Essential Acacia Utensils — Acacia Kitchen Goods</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --surface-porcelain: #FFFFFF;
+      --surface-limestone: #F5F4F0;
+      --surface-ink: #161614;
+      --ink-primary: #161614;
+      --ink-secondary: #57554E;
+      --accent-acacia: #7A4B2A;
+      --cta-evergreen: #1E3A2F;
+      --cta-evergreen-hover: #142921;
+      --hairline: #E4E2DC;
+      --hairline-strong: #CECBC2;
+      --amber-fg: #92400E;
+      --amber-bg: #FEF3C7;
+      --amber-border: #F59E0B;
+      --font-display: "Fraunces", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--surface-porcelain);
+      color: var(--ink-primary);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--cta-evergreen);
+      outline-offset: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* Internal Top Switcher */
+    .preview-toolbar {
+      background: var(--surface-ink);
+      color: var(--surface-porcelain);
+      border-bottom: 1px solid #2E2E29;
+      padding: 10px 24px;
+    }
+    .preview-toolbar-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .preview-label {
+      font-size: 13px;
+      font-weight: 500;
+      color: #D7D4CC;
+    }
+    .mode-switch {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      background: #23231F;
+      padding: 4px;
+      border-radius: 6px;
+      border: 1px solid #35352F;
+    }
+    .mode-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: #D7D4CC;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+      min-height: 36px;
+      transition: background-color 0.18s ease, color 0.18s ease;
+    }
+    .mode-btn:hover { color: #FFFFFF; }
+    .mode-btn.active {
+      background: var(--surface-porcelain);
+      color: var(--ink-primary);
+      font-weight: 600;
+    }
+
+    /* Site Header */
+    .site-header {
+      border-bottom: 1px solid var(--hairline);
+      padding: 16px 24px;
+      background: var(--surface-porcelain);
+    }
+    .site-header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand-wordmark {
+      font-family: var(--font-display);
+      font-size: 21px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+      text-decoration: none;
+    }
+    .header-status {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      font-weight: 500;
+    }
+
+    /* Container & Full-bleed Bands */
+    .wrap {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .band {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .band-limestone {
+      background: var(--surface-limestone);
+    }
+    .band-porcelain {
+      background: var(--surface-porcelain);
+    }
+
+    /* Asymmetric Hero 55 / 45 */
+    .hero-band {
+      padding: 40px 0 64px;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr);
+      gap: 48px;
+      align-items: start;
+    }
+
+    /* Left Studio Frame */
+    .studio-column {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .studio-frame {
+      background: var(--surface-limestone);
+      border: 1px solid var(--hairline);
+      padding: 28px 24px 24px;
+      min-height: 460px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .studio-top-note {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .placeholder-pill {
+      display: inline-block;
+      background: var(--amber-bg);
+      color: var(--amber-fg);
+      border: 1px solid var(--amber-border);
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .active-piece-indicator {
+      font-size: 13px;
+      color: var(--accent-acacia);
+      font-weight: 600;
+    }
+    .studio-svg-wrap {
+      width: 100%;
+      padding: 16px 0;
+      display: flex;
+      justify-content: center;
+    }
+    .studio-svg {
+      width: 100%;
+      max-width: 520px;
+      height: auto;
+      display: block;
+    }
+    .utensil-group {
+      cursor: pointer;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .utensil-group.dimmed { opacity: 0.36; }
+    .utensil-group.focused { opacity: 1; }
+    .studio-caption {
+      border-top: 1px solid var(--hairline-strong);
+      padding-top: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .studio-caption-title {
+      font-weight: 600;
+      font-size: 14.5px;
+      color: var(--ink-primary);
+    }
+    .studio-caption-desc {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      max-width: 52ch;
+    }
+
+    /* Interactive Piece Tabs */
+    .piece-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .piece-tab {
+      appearance: none;
+      background: var(--surface-porcelain);
+      border: 1px solid var(--hairline);
+      padding: 12px 10px;
+      text-align: left;
+      cursor: pointer;
+      font-family: var(--font-sans);
+      min-height: 44px;
+      transition: border-color 0.16s ease, background-color 0.16s ease;
+    }
+    .piece-tab:hover { border-color: var(--ink-secondary); }
+    .piece-tab.active {
+      border-color: var(--ink-primary);
+      background: var(--surface-limestone);
+    }
+    .piece-tab-name {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-primary);
+    }
+    .piece-tab-slot {
+      display: block;
+      font-size: 12px;
+      color: var(--ink-secondary);
+      margin-top: 2px;
+    }
+
+    /* Right Sticky Buy Column */
+    .buy-column {
+      position: sticky;
+      top: 24px;
+    }
+    .batch-tag {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent-acacia);
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(32px, 3.6vw, 44px);
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      margin: 0 0 14px;
+      color: var(--ink-primary);
+    }
+    .hero-lead {
+      font-size: 16px;
+      color: var(--ink-secondary);
+      margin: 0 0 22px;
+      max-width: 52ch;
+    }
+    .price-line {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .price-figure {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 500;
+      color: var(--ink-primary);
+    }
+    .price-context {
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    /* Set Selector */
+    .selector-label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-primary);
+      margin-bottom: 10px;
+    }
+    .variant-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .variant-btn {
+      appearance: none;
+      border: 1px solid var(--hairline-strong);
+      background: var(--surface-porcelain);
+      padding: 12px 14px;
+      text-align: left;
+      cursor: pointer;
+      font-family: var(--font-sans);
+      min-height: 54px;
+      transition: border-color 0.16s ease, background-color 0.16s ease;
+    }
+    .variant-btn:hover { border-color: var(--ink-primary); }
+    .variant-btn.selected {
+      border: 2px solid var(--ink-primary);
+      background: var(--surface-limestone);
+    }
+    .variant-title {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-primary);
+    }
+    .variant-sub {
+      display: block;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      margin-top: 2px;
+    }
+
+    /* Primary Evergreen CTA */
+    .primary-cta {
+      width: 100%;
+      appearance: none;
+      border: none;
+      background: var(--cta-evergreen);
+      color: #FFFFFF;
+      font-family: var(--font-sans);
+      font-size: 15.5px;
+      font-weight: 600;
+      padding: 16px 24px;
+      min-height: 54px;
+      cursor: pointer;
+      transition: background-color 0.18s ease;
+    }
+    .primary-cta:hover { background: var(--cta-evergreen-hover); }
+
+    .cta-disclosure {
+      margin-top: 12px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+      padding-left: 12px;
+      border-left: 2px solid var(--accent-acacia);
+    }
+    .cta-disclosure strong { color: var(--ink-primary); }
+
+    /* Buy-column Hairline Accordions */
+    .buy-accordions {
+      margin-top: 24px;
+      border-top: 1px solid var(--hairline);
+    }
+    .acc-item {
+      border-bottom: 1px solid var(--hairline);
+    }
+    .acc-trigger {
+      width: 100%;
+      appearance: none;
+      background: none;
+      border: none;
+      padding: 15px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: var(--font-sans);
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink-primary);
+      cursor: pointer;
+      text-align: left;
+      min-height: 48px;
+    }
+    .acc-icon {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      color: var(--ink-secondary);
+      transition: transform 0.2s ease;
+    }
+    .acc-item.open .acc-icon { transform: rotate(45deg); }
+    .acc-panel {
+      display: none;
+      padding: 0 0 16px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+      max-width: 58ch;
+    }
+    .acc-item.open .acc-panel { display: block; }
+
+    /* Typography for Bands */
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+      gap: 32px;
+      align-items: end;
+      margin-bottom: 36px;
+    }
+    .section-head h2 {
+      font-family: var(--font-display);
+      font-size: clamp(26px, 2.8vw, 34px);
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+    .section-head p {
+      margin: 0;
+      font-size: 15.5px;
+      color: var(--ink-secondary);
+      max-width: 60ch;
+    }
+
+    /* Editorial Comparison Split */
+    .editorial-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-top: 1px solid var(--hairline-strong);
+      border-bottom: 1px solid var(--hairline-strong);
+    }
+    .split-col {
+      padding: 32px 36px 32px 0;
+    }
+    .split-col + .split-col {
+      padding: 32px 0 32px 36px;
+      border-left: 1px solid var(--hairline-strong);
+    }
+    .split-col h3 {
+      font-family: var(--font-display);
+      font-size: 21px;
+      font-weight: 500;
+      margin: 0 0 16px;
+    }
+    .split-col ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 14px;
+    }
+    .split-col li {
+      display: grid;
+      grid-template-columns: 18px 1fr;
+      gap: 10px;
+      align-items: start;
+      font-size: 15px;
+      color: var(--ink-secondary);
+      max-width: 54ch;
+    }
+    .split-col li svg { margin-top: 4px; }
+
+    /* Spec Ledger Table */
+    .ledger-wrap { overflow-x: auto; }
+    .spec-ledger {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 620px;
+    }
+    .spec-ledger th, .spec-ledger td {
+      text-align: left;
+      padding: 16px 14px;
+      border-bottom: 1px solid var(--hairline);
+      vertical-align: top;
+      font-size: 14.5px;
+    }
+    .spec-ledger th {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      border-bottom: 1px solid var(--hairline-strong);
+    }
+    .pending-slot {
+      display: inline-block;
+      background: var(--surface-limestone);
+      color: var(--ink-secondary);
+      border: 1px solid var(--hairline-strong);
+      padding: 2px 8px;
+      font-size: 12.5px;
+      font-weight: 500;
+    }
+
+    /* Chronological FTC Timeline */
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--hairline-strong);
+    }
+    .timeline-step {
+      padding: 28px 28px 12px 0;
+    }
+    .timeline-step + .timeline-step {
+      padding: 28px 28px 12px 28px;
+      border-left: 1px solid var(--hairline);
+    }
+    .step-num {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 500;
+      color: var(--accent-acacia);
+      margin-bottom: 8px;
+    }
+    .timeline-step h3 {
+      font-size: 17px;
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+    .timeline-step p {
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+      margin: 0;
+      max-width: 44ch;
+    }
+
+    /* Care Row */
+    .care-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
+    }
+    .care-cell {
+      padding: 24px 20px 24px 0;
+    }
+    .care-cell + .care-cell {
+      padding: 24px 20px;
+      border-left: 1px solid var(--hairline);
+    }
+    .care-cell h3 {
+      font-size: 15.5px;
+      font-weight: 600;
+      margin: 0 0 6px;
+    }
+    .care-cell p {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin: 0;
+    }
+
+    /* FAQ */
+    .faq-list {
+      border-top: 1px solid var(--hairline);
+      max-width: 820px;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--hairline);
+    }
+    .faq-q {
+      width: 100%;
+      appearance: none;
+      background: none;
+      border: none;
+      padding: 20px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink-primary);
+      text-align: left;
+      cursor: pointer;
+      min-height: 52px;
+    }
+    .faq-a {
+      display: none;
+      padding: 0 0 20px;
+      font-size: 15px;
+      color: var(--ink-secondary);
+      max-width: 68ch;
+    }
+    .faq-item.open .faq-a { display: block; }
+    .faq-item.open .acc-icon { transform: rotate(45deg); }
+
+    /* Footer */
+    footer {
+      padding: 32px 24px 96px;
+      border-top: 1px solid var(--hairline);
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+    }
+    .footer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* Sticky Mobile Bar */
+    .mobile-sticky-bar {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 40;
+      background: var(--surface-porcelain);
+      border-top: 1px solid var(--hairline-strong);
+      padding: 12px 16px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .mobile-sticky-meta {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+    .mobile-sticky-price {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--ink-primary);
+    }
+    .mobile-sticky-sub {
+      font-size: 12px;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .mobile-sticky-btn {
+      appearance: none;
+      border: none;
+      background: var(--cta-evergreen);
+      color: #FFFFFF;
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 12px 18px;
+      min-height: 44px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    /* Slide-over Drawer (Right on desktop, Bottom Sheet on mobile) */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(22, 22, 20, 0.52);
+      display: none;
+      justify-content: flex-end;
+      align-items: stretch;
+      z-index: 100;
+    }
+    .drawer-backdrop.open { display: flex; }
+    .drawer-panel {
+      width: 100%;
+      max-width: 440px;
+      background: var(--surface-porcelain);
+      border-left: 1px solid var(--hairline);
+      padding: 28px 24px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .drawer-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .drawer-head h3 {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 500;
+      margin: 0;
+    }
+    .drawer-close {
+      appearance: none;
+      background: var(--surface-limestone);
+      border: 1px solid var(--hairline-strong);
+      width: 40px;
+      height: 40px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink-primary);
+    }
+    .demo-banner {
+      background: var(--amber-bg);
+      color: var(--amber-fg);
+      border: 1px solid var(--amber-border);
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+    .field label {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-primary);
+    }
+    .field input, .field select {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid var(--hairline-strong);
+      background: var(--surface-porcelain);
+      font-family: var(--font-sans);
+      font-size: 15px;
+      color: var(--ink-primary);
+      min-height: 46px;
+    }
+    .drawer-submit {
+      width: 100%;
+      appearance: none;
+      border: none;
+      background: var(--cta-evergreen);
+      color: #FFFFFF;
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 600;
+      padding: 14px 18px;
+      min-height: 48px;
+      cursor: pointer;
+    }
+    .drawer-submit:hover { background: var(--cta-evergreen-hover); }
+    .demo-result {
+      display: none;
+      background: var(--surface-limestone);
+      border-left: 3px solid var(--cta-evergreen);
+      padding: 12px 14px;
+      font-size: 13.5px;
+      color: var(--ink-primary);
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+      .buy-column { position: static; }
+      .section-head { grid-template-columns: 1fr; gap: 12px; }
+      .editorial-split { grid-template-columns: 1fr; }
+      .split-col { padding: 24px 0; }
+      .split-col + .split-col {
+        padding: 24px 0;
+        border-left: none;
+        border-top: 1px solid var(--hairline-strong);
+      }
+      .timeline-grid { grid-template-columns: 1fr; }
+      .timeline-step, .timeline-step + .timeline-step {
+        padding: 20px 0;
+        border-left: none;
+        border-top: 1px solid var(--hairline);
+      }
+      .timeline-step:first-child { border-top: none; }
+      .care-strip { grid-template-columns: 1fr 1fr; }
+      .care-cell, .care-cell + .care-cell {
+        padding: 18px 14px 18px 0;
+        border-left: none;
+        border-bottom: 1px solid var(--hairline);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .wrap { padding: 0 16px; }
+      .preview-toolbar { padding: 10px 16px; }
+      .site-header { padding: 14px 16px; }
+      .hero-band { padding: 20px 0 44px; }
+      .band { padding: 44px 0; }
+      .studio-frame { min-height: 360px; padding: 18px 16px; }
+      .piece-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .care-strip { grid-template-columns: 1fr; }
+      .mobile-sticky-bar { display: flex; }
+      .drawer-backdrop { align-items: flex-end; }
+      .drawer-panel {
+        max-width: 100%;
+        max-height: 88vh;
+        border-left: none;
+        border-top: 1px solid var(--hairline);
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Internal Switcher Bar -->
+  <div class="preview-toolbar" role="region" aria-label="Internal Test Mode Switcher">
+    <div class="preview-toolbar-inner">
+      <div class="preview-label">Internal preview bar: switch fulfillment test mode</div>
+      <div class="mode-switch">
+        <button type="button" class="mode-btn active" data-mode="preorder">Mode A: Pre-Order $0 today</button>
+        <button type="button" class="mode-btn" data-mode="waitlist">Mode B: Waitlist (email only)</button>
+        <button type="button" class="mode-btn" data-mode="direct">Mode C: Track 1 Direct ship</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a href="#top" class="brand-wordmark">Acacia Kitchen Goods</a>
+      <div class="header-status" id="headerStatus">Batch 1 demand test, US direct</div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-band band-porcelain">
+      <div class="wrap">
+        <div class="hero-grid">
+          <!-- Left: Architectural Studio Frame + Piece Inspector -->
+          <div class="studio-column">
+            <div class="studio-frame">
+              <div class="studio-top-note">
+                <span class="placeholder-pill">[Placeholder — Thay bằng ảnh thật 4 món từ NCC trước khi mở bán]</span>
+                <span class="active-piece-indicator" id="pieceIndicator">Showing all 4 pieces</span>
+              </div>
+
+              <div class="studio-svg-wrap">
+                <svg class="studio-svg" viewBox="0 0 460 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four solid acacia wood kitchen utensils">
+                  <defs>
+                    <linearGradient id="acaciaGrain" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#A86E43" />
+                      <stop offset="55%" stop-color="#7A4B2A" />
+                      <stop offset="100%" stop-color="#5B361D" />
+                    </linearGradient>
+                  </defs>
+                  <!-- Subtle tabletop rule -->
+                  <line x1="24" y1="212" x2="436" y2="212" stroke="#DCD9D0" stroke-width="1" />
+
+                  <!-- 1. Flat Turner -->
+                  <g class="utensil-group focused" data-piece="turner" transform="translate(36, 14)">
+                    <rect x="30" y="96" width="12" height="100" rx="6" fill="url(#acaciaGrain)" />
+                    <path d="M12 18 Q36 11 60 18 L57 92 Q36 100 15 92 Z" fill="url(#acaciaGrain)" />
+                    <circle cx="36" cy="182" r="2.5" fill="#F5F4F0" />
+                    <text x="36" y="216" text-anchor="middle" font-size="11" fill="#57554E" font-family="Plus Jakarta Sans, sans-serif" font-weight="600">01 Flat Turner</text>
+                  </g>
+
+                  <!-- 2. Angled Wok Spatula -->
+                  <g class="utensil-group focused" data-piece="angled" transform="translate(142, 14)">
+                    <rect x="30" y="96" width="12" height="100" rx="6" fill="url(#acaciaGrain)" />
+                    <path d="M14 28 L58 12 L55 94 Q34 100 16 90 Z" fill="url(#acaciaGrain)" />
+                    <circle cx="36" cy="182" r="2.5" fill="#F5F4F0" />
+                    <text x="36" y="216" text-anchor="middle" font-size="11" fill="#57554E" font-family="Plus Jakarta Sans, sans-serif" font-weight="600">02 Angled Spatula</text>
+                  </g>
+
+                  <!-- 3. Slotted Spoon -->
+                  <g class="utensil-group focused" data-piece="slotted" transform="translate(248, 14)">
+                    <rect x="30" y="96" width="12" height="100" rx="6" fill="url(#acaciaGrain)" />
+                    <ellipse cx="36" cy="54" rx="23" ry="40" fill="url(#acaciaGrain)" />
+                    <rect x="25" y="34" width="4" height="38" rx="2" fill="#F5F4F0" />
+                    <rect x="34" y="29" width="4" height="48" rx="2" fill="#F5F4F0" />
+                    <rect x="43" y="34" width="4" height="38" rx="2" fill="#F5F4F0" />
+                    <circle cx="36" cy="182" r="2.5" fill="#F5F4F0" />
+                    <text x="36" y="216" text-anchor="middle" font-size="11" fill="#57554E" font-family="Plus Jakarta Sans, sans-serif" font-weight="600">03 Slotted Spoon</text>
+                  </g>
+
+                  <!-- 4. Deep Ladle -->
+                  <g class="utensil-group focused" data-piece="ladle" transform="translate(354, 14)">
+                    <rect x="30" y="96" width="12" height="100" rx="6" fill="url(#acaciaGrain)" />
+                    <circle cx="36" cy="58" r="28" fill="url(#acaciaGrain)" />
+                    <circle cx="36" cy="58" r="19" fill="#5B361D" opacity="0.45" />
+                    <circle cx="36" cy="182" r="2.5" fill="#F5F4F0" />
+                    <text x="36" y="216" text-anchor="middle" font-size="11" fill="#57554E" font-family="Plus Jakarta Sans, sans-serif" font-weight="600">04 Deep Ladle</text>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="studio-caption">
+                <div class="studio-caption-title" id="captionTitle">Complete 4-piece daily set</div>
+                <div class="studio-caption-desc" id="captionDesc">
+                  Flat Turner, Angled Wok Spatula, Slotted Spoon, and Deep Ladle. Replace SVG placeholders with verified factory sample photos before launch.
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Piece Tabs -->
+            <div class="piece-tabs" role="tablist" aria-label="Inspect each utensil">
+              <button type="button" class="piece-tab" data-piece="turner">
+                <span class="piece-tab-name">1. Flat Turner</span>
+                <span class="piece-tab-slot">[Ảnh &amp; số đo NCC]</span>
+              </button>
+              <button type="button" class="piece-tab" data-piece="angled">
+                <span class="piece-tab-name">2. Angled Wok</span>
+                <span class="piece-tab-slot">[Ảnh &amp; số đo NCC]</span>
+              </button>
+              <button type="button" class="piece-tab" data-piece="slotted">
+                <span class="piece-tab-name">3. Slotted Spoon</span>
+                <span class="piece-tab-slot">[Ảnh &amp; số đo NCC]</span>
+              </button>
+              <button type="button" class="piece-tab" data-piece="ladle">
+                <span class="piece-tab-name">4. Deep Ladle</span>
+                <span class="piece-tab-slot">[Ảnh &amp; số đo NCC]</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Clean Sticky Buy Column -->
+          <div class="buy-column">
+            <span class="batch-tag" id="batchTag">Batch 1 Pre-Order, $0 charged today</span>
+            <h1>Four essential acacia utensils</h1>
+            <p class="hero-lead">
+              Carved from solid small-leaf acacia wood and finished solely with food-grade oil. Built for daily sautéing, flipping, and ladling on non-stick skillets without plastic melt.
+            </p>
+
+            <div class="price-line">
+              <span class="price-figure" id="priceDisplay">$49.99</span>
+              <span class="price-context" id="priceContext">4-Piece Set, pay $0 today</span>
+            </div>
+
+            <span class="selector-label">Choose set configuration</span>
+            <div class="variant-row">
+              <button type="button" class="variant-btn selected" data-variant="4pc" data-price="$49.99">
+                <span class="variant-title">4-Piece Set</span>
+                <span class="variant-sub">$49.99, light pack</span>
+              </button>
+              <button type="button" class="variant-btn" data-variant="6pc" data-price="$59.99">
+                <span class="variant-title">6-Piece Set</span>
+                <span class="variant-sub">$59.99, extended batch</span>
+              </button>
+            </div>
+
+            <button type="button" class="primary-cta" id="mainCtaBtn">Reserve Batch 1 ($0 charged today)</button>
+
+            <div class="cta-disclosure" id="ctaDisclosure">
+              <strong>Shopify Payment Mandate (Mode A):</strong> Your card is stored securely with <strong>$0 charged today</strong> and charged <strong>$49.99</strong> only when Batch 1 clears quality check and ships. <strong>Estimated Delivery: 6–8 Weeks from Batch 1 Close</strong>. Cancel free in 1 click anytime prior to dispatch.
+            </div>
+
+            <!-- 3 Clean Hairline Accordions inside Buy Column -->
+            <div class="buy-accordions">
+              <div class="acc-item open">
+                <button type="button" class="acc-trigger" aria-expanded="true">
+                  <span>What is in the box</span>
+                  <svg class="acc-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3v10M3 8h10"/></svg>
+                </button>
+                <div class="acc-panel">
+                  One Flat Turner, one Angled Wok Spatula, one Slotted Spoon, and one Deep Ladle packed in an unbranded kraft box with a printed wood-care card. No heavy countertop crock included.
+                </div>
+              </div>
+              <div class="acc-item">
+                <button type="button" class="acc-trigger" aria-expanded="false">
+                  <span>Pre-order and FTC 30-day rule</span>
+                  <svg class="acc-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3v10M3 8h10"/></svg>
+                </button>
+                <div class="acc-panel">
+                  We state an explicit 6–8 week ocean-freight ship window upfront. If production slips beyond that window, we email you immediately with a revised ship date and 1-click free cancellation.
+                </div>
+              </div>
+              <div class="acc-item">
+                <button type="button" class="acc-trigger" aria-expanded="false">
+                  <span>Care and finish</span>
+                  <svg class="acc-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3v10M3 8h10"/></svg>
+                </button>
+                <div class="acc-panel">
+                  Finished with food-grade mineral oil only (zero polyurethane lacquer). Wash quickly by hand with warm soapy water, towel dry immediately, never soak, and never run through a dishwasher.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-bleed Limestone Band: Editorial Comparison -->
+    <section class="band band-limestone">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Why home cooks drop black plastic utensils</h2>
+          <p>
+            High-heat skillets fray nylon edges, while glossy lacquered spoons flake coating into hot sauce. Single-piece oiled acacia stays gentle on cookware and clean in the pan.
+          </p>
+        </div>
+        <div class="editorial-split">
+          <div class="split-col">
+            <h3>Black plastic on high heat</h3>
+            <ul>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#92400E" stroke-width="1.6"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+                <span>Nylon turner tips soften, curl, and fray along hot pan rims.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#92400E" stroke-width="1.6"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+                <span>Cheap gloss-coated wood spoons can peel synthetic lacquer in simmering broth.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#92400E" stroke-width="1.6"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+                <span>Two-piece glued handles loosen and split after repeated warm washes.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="split-col">
+            <h3>Single-piece oiled acacia</h3>
+            <ul>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#1E3A2F" stroke-width="1.8"><path d="M3 8.5l3.2 3.2L13 5"/></svg>
+                <span>Dense hardwood edges stay firm during everyday searing and sautéing.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#1E3A2F" stroke-width="1.8"><path d="M3 8.5l3.2 3.2L13 5"/></svg>
+                <span>Sanded smooth and conditioned solely with food-safe mineral oil.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#1E3A2F" stroke-width="1.8"><path d="M3 8.5l3.2 3.2L13 5"/></svg>
+                <span>Rounded bevels glide across non-stick, ceramic, and enameled cast iron without scratching.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Piece Spec Ledger -->
+    <section class="band band-porcelain">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Exact 4-piece specification ledger</h2>
+          <p>
+            Every shape in the box is listed honestly. Exact millimeter dimensions and boxed weights stay marked pending until weighed on the factory sample.
+          </p>
+        </div>
+        <div class="ledger-wrap">
+          <table class="spec-ledger">
+            <thead>
+              <tr>
+                <th>Piece</th>
+                <th>Daily kitchen job</th>
+                <th>Dimensions</th>
+                <th>Piece weight</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>1. Flat Turner</strong></td>
+                <td>Flipping eggs, pancakes, fish fillets, and smash burgers</td>
+                <td><span class="pending-slot">[Chờ số đo thật từ NCC]</span></td>
+                <td><span class="pending-slot">[Chờ cân thật]</span></td>
+              </tr>
+              <tr>
+                <td><strong>2. Angled Wok Spatula</strong></td>
+                <td>Sweeping curved pan corners for stir-fries and sautéed greens</td>
+                <td><span class="pending-slot">[Chờ số đo thật từ NCC]</span></td>
+                <td><span class="pending-slot">[Chờ cân thật]</span></td>
+              </tr>
+              <tr>
+                <td><strong>3. Slotted Spoon</strong></td>
+                <td>Lifting pasta, dumplings, and poached items while draining liquid</td>
+                <td><span class="pending-slot">[Chờ số đo thật từ NCC]</span></td>
+                <td><span class="pending-slot">[Chờ cân thật]</span></td>
+              </tr>
+              <tr>
+                <td><strong>4. Deep Ladle</strong></td>
+                <td>Portioning stocks, stews, sauces, and curries without scratching</td>
+                <td><span class="pending-slot">[Chờ số đo thật từ NCC]</span></td>
+                <td><span class="pending-slot">[Chờ cân thật]</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- FTC 30-Day Rule & Batch 1 Timeline (Hidden in Direct mode) -->
+    <section class="band band-limestone" id="ftcSection">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Batch 1 timeline and FTC 30-Day Rule protection</h2>
+          <p id="ftcLeadText">
+            We test demand before ordering a factory production run, so payment timing, batch minimums, and delay rights are stated before you click reserve.
+          </p>
+        </div>
+        <div class="timeline-grid">
+          <div class="timeline-step">
+            <div class="step-num">01</div>
+            <h3>Reserve at $0 today</h3>
+            <p id="step1Text">
+              In Pre-Order Charge-Later mode, your payment method is saved via Shopify Payment Mandate with $0 collected upfront.
+            </p>
+          </div>
+          <div class="timeline-step">
+            <div class="step-num">02</div>
+            <h3>14-day Batch 1 demand check</h3>
+            <p>
+              Batch 1 goes into production only when we hit [Target: 100–120 reservations in 14 days]. If we miss the target, every reservation cancels at $0.
+            </p>
+          </div>
+          <div class="timeline-step">
+            <div class="step-num">03</div>
+            <h3>Ship in 6–8 weeks with FTC protection</h3>
+            <p id="ftcWindowText">
+              Estimated Delivery: 6–8 Weeks from Batch 1 Close [DD/MM/YYYY]. Any delay triggers immediate email notice, revised date, and 1-click free cancellation per the FTC 30-Day Rule.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimalist 4-Item Care Strip -->
+    <section class="band band-porcelain">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Four habits to keep solid wood smooth</h2>
+          <p>
+            Solid wood reacts to standing water and high steam. Following these four steps prevents hairline splitting and raised grain.
+          </p>
+        </div>
+        <div class="care-strip">
+          <div class="care-cell">
+            <h3>Hand wash warm</h3>
+            <p>Rinse promptly with warm water and mild dish soap right after cooking.</p>
+          </div>
+          <div class="care-cell">
+            <h3>Never soak</h3>
+            <p>Keep utensils out of standing sink water and out of the dishwasher.</p>
+          </div>
+          <div class="care-cell">
+            <h3>Towel dry promptly</h3>
+            <p>Wipe dry with a clean towel and stand upright to air-dry evenly.</p>
+          </div>
+          <div class="care-cell">
+            <h3>Re-oil monthly</h3>
+            <p>Buff a thin drop of food-grade mineral oil whenever wood looks dry.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-Question FAQ -->
+    <section class="band band-porcelain" style="border-bottom: none;">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Frequently asked questions</h2>
+          <p>Direct answers on billing timing, FTC shipping windows, wood finish, and daily care.</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-q" aria-expanded="true">
+              <span>1. When is my card charged for Batch 1 pre-orders?</span>
+              <svg class="acc-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3v10M3 8h10"/></svg>
+            </button>
+            <div class="faq-a">
+              In Charge-Later Pre-Order mode, $0 is charged when you reserve. Your card is vaulted via Shopify Payment Mandate and charged only when Batch 1 passes inspection and is ready to ship.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>2. What happens if Batch 1 does not hit minimum orders or ships late?</span>
+              <svg class="acc-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3v10M3 8h10"/></svg>
+            </button>
+            <div class="faq-a">
+              If the 14-day batch minimum is not reached, reservations cancel automatically at $0 cost. If ocean freight delays past the 6–8 week window, you receive an immediate update and a 1-click cancellation link under FTC rules.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>3. Can I place these acacia utensils in the dishwasher?</span>
+              <svg class="acc-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3v10M3 8h10"/></svg>
+            </button>
+            <div class="faq-a">
+              No. Dishwasher heat and standing steam swell wood fibers and cause cracking. Quick hand-washing and towel drying keep the surface smooth.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>4. Is there polyurethane lacquer or varnish on the wood?</span>
+              <svg class="acc-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3v10M3 8h10"/></svg>
+            </button>
+            <div class="faq-a">
+              No synthetic polyurethane clearcoat. Each utensil is sanded smooth and conditioned solely with food-grade oil.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>5. Why focus on 4 core pieces without a countertop crock?</span>
+              <svg class="acc-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3v10M3 8h10"/></svg>
+            </button>
+            <div class="faq-a">
+              Shipping the four daily shapes without a heavy crock lowers parcel weight, avoids split crocks in transit, and keeps the price accessible.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>Acacia Kitchen Goods — Template nội bộ Hermes Clip</span>
+      <span>Không review giả, không đồng hồ đếm ngược giả, không cam kết y tế chưa kiểm chứng.</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="mobile-sticky-bar" id="mobileStickyBar">
+    <div class="mobile-sticky-meta">
+      <span class="mobile-sticky-price" id="mobilePrice">$49.99</span>
+      <span class="mobile-sticky-sub" id="mobileSub">4-Piece Set, $0 today</span>
+    </div>
+    <button type="button" class="mobile-sticky-btn" id="mobileCtaBtn">Reserve Batch 1</button>
+  </div>
+
+  <!-- Right-hand Slide-over Drawer (Bottom Sheet on Mobile) -->
+  <div class="drawer-backdrop" id="demoDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <h3 id="drawerTitle">Reserve Batch 1</h3>
+        <button type="button" class="drawer-close" id="closeDrawerBtn" aria-label="Close drawer">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3l10 10M13 3L3 13"/></svg>
+        </button>
+      </div>
+      <div class="demo-banner">Demo preview — no card collected and no data submitted externally</div>
+      <p id="drawerSummary" style="margin:0; font-size:14px; color:#57554E;">
+        Simulates Shopify Payment Mandate flow ($0 today, charged upon dispatch in 6–8 weeks).
+      </p>
+      <form id="demoForm">
+        <div class="field">
+          <label for="buyerName">Full name</label>
+          <input id="buyerName" type="text" placeholder="Jane Doe" required />
+        </div>
+        <div class="field">
+          <label for="buyerEmail">Email address</label>
+          <input id="buyerEmail" type="email" placeholder="redacted" required />
+        </div>
+        <div class="field">
+          <label for="buyerSet">Set selection</label>
+          <select id="buyerSet">
+            <option value="4-Piece Set ($49.99)">4-Piece Set ($49.99)</option>
+            <option value="6-Piece Set ($59.99)">6-Piece Set ($59.99)</option>
+          </select>
+        </div>
+        <button type="submit" class="drawer-submit" id="drawerSubmitBtn">Confirm demo reservation</button>
+      </form>
+      <div class="demo-result" id="demoResult"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var modeConfigs = {
+        preorder: {
+          headerStatus: "Batch 1 demand test, US direct",
+          batchTag: "Batch 1 Pre-Order, $0 charged today",
+          priceContext: "pay $0 today, ships in 6–8 weeks",
+          cta: "Reserve Batch 1 ($0 charged today)",
+          mobileCta: "Reserve Batch 1",
+          mobileSubSuffix: "$0 today",
+          disclosure: "<strong>Shopify Payment Mandate (Mode A):</strong> Your card is stored securely with <strong>$0 charged today</strong> and charged <strong>{PRICE}</strong> only when Batch 1 clears quality check and ships. <strong>Estimated Delivery: 6–8 Weeks from Batch 1 Close</strong>. Cancel free in 1 click anytime prior to dispatch.",
+          ftcVisible: true,
+          ftcLead: "We test demand before ordering a factory production run, so payment timing, batch minimums, and delay rights are stated before you click reserve.",
+          step1Text: "In Pre-Order Charge-Later mode, your payment method is saved via Shopify Payment Mandate with $0 collected upfront.",
+          ftcWindow: "Estimated Delivery: 6–8 Weeks from Batch 1 Close [DD/MM/YYYY]. Any delay triggers immediate email notice, revised date, and 1-click free cancellation per the FTC 30-Day Rule.",
+          drawerTitle: "Reserve Batch 1 ($0 today)",
+          drawerSummary: "Simulates Shopify Payment Mandate flow ($0 today, charged upon dispatch in 6–8 weeks). Zero card inputs are shown in this local demo.",
+          submitLabel: "Confirm demo reservation"
+        },
+        waitlist: {
+          headerStatus: "Batch 1 interest check, email waitlist",
+          batchTag: "Waitlist open, no card required",
+          priceContext: "target launch price, free spot",
+          cta: "Join Batch 1 waitlist",
+          mobileCta: "Join waitlist",
+          mobileSubSuffix: "no card needed",
+          disclosure: "<strong>Waitlist Disclosure (Mode B):</strong> Leaving your email holds priority access for Batch 1 with <strong>no card required and zero commitment</strong>. Expected production and delivery window is <strong>6–8 weeks</strong> once Batch 1 opens.",
+          ftcVisible: true,
+          ftcLead: "Zero-friction waitlist checks demand before committing to factory MOQ, with estimated 6–8 week timelines stated upfront.",
+          step1Text: "Leave your email address only. No payment method is stored or authorized during waitlist mode.",
+          ftcWindow: "Estimated Delivery: 6–8 Weeks once Batch 1 opens [DD/MM/YYYY]. Confirmed ship dates go out by email before checkout opens.",
+          drawerTitle: "Join Batch 1 waitlist",
+          drawerSummary: "Demo preview for Mức 2 email waitlist testing before placing factory inventory orders.",
+          submitLabel: "Save demo waitlist spot"
+        },
+        direct: {
+          headerStatus: "Track 1 direct fulfillment, in stock",
+          batchTag: "Direct ship, 7–12 business days",
+          priceContext: "ships in 7–12 business days",
+          cta: "Order {SET} ({PRICE})",
+          mobileCta: "Order now",
+          mobileSubSuffix: "7–12 days ship",
+          disclosure: "<strong>Direct Shipping Disclosure (Mode C, Track 1):</strong> Activate only once factory single-unit landed cost is verified at ≤ $15–$16. <strong>Ships in 7–12 business days with 30-day return window</strong>.",
+          ftcVisible: false,
+          ftcLead: "",
+          step1Text: "",
+          ftcWindow: "",
+          drawerTitle: "Direct order preview",
+          drawerSummary: "Demo preview for Track 1 direct fulfillment when 4-piece landed cost is verified at ≤ $15–$16.",
+          submitLabel: "Simulate direct order"
+        }
+      };
+
+      var pieces = {
+        turner: {
+          indicator: "Inspecting 01: Flat Turner",
+          title: "1. Flat Turner",
+          desc: "Beveled leading edge slides cleanly under eggs, pancakes, and fish fillets without scraping non-stick pans. [Chờ ảnh thật & số đo từ NCC]"
+        },
+        angled: {
+          indicator: "Inspecting 02: Angled Wok Spatula",
+          title: "2. Angled Wok Spatula",
+          desc: "Angled corner edge sweeps curved skillet walls for stir-fries and sautéed vegetables. [Chờ ảnh thật & số đo từ NCC]"
+        },
+        slotted: {
+          indicator: "Inspecting 03: Slotted Spoon",
+          title: "3. Slotted Spoon",
+          desc: "Three drainage slots lift pasta, dumplings, and simmered vegetables out of liquid cleanly. [Chờ ảnh thật & số đo từ NCC]"
+        },
+        ladle: {
+          indicator: "Inspecting 04: Deep Ladle",
+          title: "4. Deep Ladle",
+          desc: "Carved deep bowl serves broths, stews, and sauces without metallic clatter on enameled pots. [Chờ ảnh thật & số đo từ NCC]"
+        }
+      };
+
+      var currentMode = "preorder";
+      var currentVariant = "4pc";
+      var currentPrice = "$49.99";
+      var activePiece = null;
+
+      var modeBtns = document.querySelectorAll(".mode-btn");
+      var variantBtns = document.querySelectorAll(".variant-btn");
+      var pieceTabs = document.querySelectorAll(".piece-tab");
+      var utensilGroups = document.querySelectorAll(".utensil-group");
+
+      var headerStatusEl = document.getElementById("headerStatus");
+      var batchTagEl = document.getElementById("batchTag");
+      var priceDisplayEl = document.getElementById("priceDisplay");
+      var priceContextEl = document.getElementById("priceContext");
+      var mainCtaBtn = document.getElementById("mainCtaBtn");
+      var ctaDisclosureEl = document.getElementById("ctaDisclosure");
+      var ftcSectionEl = document.getElementById("ftcSection");
+      var ftcLeadEl = document.getElementById("ftcLeadText");
+      var step1TextEl = document.getElementById("step1Text");
+      var ftcWindowEl = document.getElementById("ftcWindowText");
+
+      var mobilePriceEl = document.getElementById("mobilePrice");
+      var mobileSubEl = document.getElementById("mobileSub");
+      var mobileCtaBtn = document.getElementById("mobileCtaBtn");
+
+      var pieceIndicatorEl = document.getElementById("pieceIndicator");
+      var captionTitleEl = document.getElementById("captionTitle");
+      var captionDescEl = document.getElementById("captionDesc");
+
+      var drawerEl = document.getElementById("demoDrawer");
+      var drawerTitleEl = document.getElementById("drawerTitle");
+      var drawerSummaryEl = document.getElementById("drawerSummary");
+      var drawerSubmitBtn = document.getElementById("drawerSubmitBtn");
+      var buyerSetEl = document.getElementById("buyerSet");
+      var demoForm = document.getElementById("demoForm");
+      var demoResultEl = document.getElementById("demoResult");
+      var closeDrawerBtn = document.getElementById("closeDrawerBtn");
+
+      function updateView() {
+        var cfg = modeConfigs[currentMode];
+        var setLabel = currentVariant === "4pc" ? "4-Piece Set" : "6-Piece Set";
+
+        headerStatusEl.textContent = cfg.headerStatus;
+        batchTagEl.textContent = cfg.batchTag;
+        priceDisplayEl.textContent = currentPrice;
+        priceContextEl.textContent = setLabel + ", " + cfg.priceContext;
+
+        mainCtaBtn.textContent = cfg.cta.replace("{SET}", setLabel).replace("{PRICE}", currentPrice);
+        ctaDisclosureEl.innerHTML = cfg.disclosure.replace("{PRICE}", currentPrice);
+
+        mobilePriceEl.textContent = currentPrice;
+        mobileSubEl.textContent = setLabel + ", " + cfg.mobileSubSuffix;
+        mobileCtaBtn.textContent = cfg.mobileCta;
+
+        ftcSectionEl.style.display = cfg.ftcVisible ? "block" : "none";
+        if (cfg.ftcVisible) {
+          ftcLeadEl.textContent = cfg.ftcLead;
+          step1TextEl.textContent = cfg.step1Text;
+          ftcWindowEl.textContent = cfg.ftcWindow;
+        }
+
+        drawerTitleEl.textContent = cfg.drawerTitle;
+        drawerSummaryEl.textContent = cfg.drawerSummary;
+        drawerSubmitBtn.textContent = cfg.submitLabel;
+        buyerSetEl.value = setLabel + " (" + currentPrice + ")";
+      }
+
+      function selectPiece(pieceKey) {
+        if (activePiece === pieceKey) {
+          activePiece = null;
+          pieceTabs.forEach(function (t) { t.classList.remove("active"); });
+          utensilGroups.forEach(function (g) {
+            g.classList.remove("dimmed");
+            g.classList.add("focused");
+          });
+          pieceIndicatorEl.textContent = "Showing all 4 pieces";
+          captionTitleEl.textContent = "Complete 4-piece daily set";
+          captionDescEl.textContent = "Flat Turner, Angled Wok Spatula, Slotted Spoon, and Deep Ladle. Replace SVG placeholders with verified factory sample photos before launch.";
+          return;
+        }
+
+        activePiece = pieceKey;
+        var info = pieces[pieceKey];
+        pieceTabs.forEach(function (t) {
+          t.classList.toggle("active", t.getAttribute("data-piece") === pieceKey);
+        });
+        utensilGroups.forEach(function (g) {
+          var isMatch = g.getAttribute("data-piece") === pieceKey;
+          g.classList.toggle("focused", isMatch);
+          g.classList.toggle("dimmed", !isMatch);
+        });
+        pieceIndicatorEl.textContent = info.indicator;
+        captionTitleEl.textContent = info.title;
+        captionDescEl.textContent = info.desc;
+      }
+
+      modeBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          modeBtns.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          currentMode = btn.getAttribute("data-mode");
+          updateView();
+        });
+      });
+
+      variantBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          variantBtns.forEach(function (b) { b.classList.remove("selected"); });
+          btn.classList.add("selected");
+          currentVariant = btn.getAttribute("data-variant");
+          currentPrice = btn.getAttribute("data-price");
+          updateView();
+        });
+      });
+
+      pieceTabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          selectPiece(tab.getAttribute("data-piece"));
+        });
+      });
+
+      utensilGroups.forEach(function (grp) {
+        grp.addEventListener("click", function () {
+          selectPiece(grp.getAttribute("data-piece"));
+        });
+      });
+
+      document.querySelectorAll(".acc-trigger, .faq-q").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var item = btn.parentElement;
+          var willOpen = !item.classList.contains("open");
+          item.classList.toggle("open", willOpen);
+          btn.setAttribute("aria-expanded", willOpen ? "true" : "false");
+        });
+      });
+
+      function openDrawer() {
+        demoResultEl.style.display = "none";
+        drawerEl.classList.add("open");
+      }
+
+      mainCtaBtn.addEventListener("click", openDrawer);
+      mobileCtaBtn.addEventListener("click", openDrawer);
+
+      closeDrawerBtn.addEventListener("click", function () {
+        drawerEl.classList.remove("open");
+      });
+
+      drawerEl.addEventListener("click", function (e) {
+        if (e.target === drawerEl) {
+          drawerEl.classList.remove("open");
+        }
+      });
+
+      demoForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var name = document.getElementById("buyerName").value.trim();
+        var email = document.getElementById("buyerEmail").value.trim();
+        var chosen = buyerSetEl.value;
+        demoResultEl.textContent = "Đã ghi nhận DEMO cục bộ (" + currentMode + "): " + name + " (" + email + "), " + chosen + ". Không thu thẻ và không gửi dữ liệu ra ngoài.";
+        demoResultEl.style.display = "block";
+      });
+
+      updateView();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+{
+  "slug": "go-keo",
+  "shortName": "Acacia 4-Pc Set",
+  "brandMark": "ACACIA",
+  "brandSub": "KITCHEN GOODS",
+  "pageTitle": "ACACIA* — Four Essential Small-Leaf Acacia Utensils",
+  "defaultTheme": "graza-olive",
+  "defaultMode": "preorder",
+  "shopifyStoreDomain": null,
+  "hero": {
+    "badge": "BATCH 01 · SOLID SMALL-LEAF ACACIA",
+    "headlinePrefix": "Ditch the",
+    "headlineItalic": "melting",
+    "headlineSuffix": "black plastic.",
+    "subcopy": "Four single-piece solid acacia cooking utensils, hand-sanded and conditioned with food-grade mineral oil. Warm hardwood built for everyday frying, tossing, and ladling on non-stick skillets.",
+    "secondaryCta": "See all 4 pieces",
+    "stats": [
+      { "label": "WOOD", "value": "100% Solid Acacia" },
+      { "label": "COATING", "value": "Zero PU Lacquer" },
+      { "label": "PROTECTION", "value": "FTC 30-Day Rule" }
+    ],
+    "mainImage": "/images/hero-acacia-set.jpg",
+    "mainImageAlt": "Four essential solid acacia wood utensils on sunlit Carrara marble",
+    "mainCardCaption": "Essential 4-Piece Set",
+    "insetImage": "/images/macro-oil-water.jpg",
+    "insetImageAlt": "Macro water droplets beading on oiled acacia wood",
+    "insetLabel": "WATER-BEAD OIL FINISH TEST"
+  },
+  "marquee": [
+    "100% SOLID SMALL-LEAF ACACIA",
+    "ZERO PU LACQUER",
+    "FOOD-GRADE MINERAL OIL",
+    "SAFE ON NON-STICK PANS",
+    "SINGLE-PIECE CARVED",
+    "NO BULKY CROCK TAX"
+  ],
+  "buyBox": {
+    "conceptBadge": "CONCEPT STUDIO PHOTO",
+    "titleRegular": "The Daily Acacia",
+    "titleItalic": "4-Piece Set",
+    "description": "Solid small-leaf acacia utensils sanded silky smooth and rubbed solely with food-grade mineral oil. Replace flaking nylon tools with warm hardwood built for non-stick cookware.",
+    "bullets": [
+      "Carved from single-piece solid acacia — no glued handles",
+      "Food-grade mineral-oil finish — zero PU gloss lacquer",
+      "Smooth beveled edges protect non-stick & ceramic pans"
+    ],
+    "accordions": [
+      {
+        "id": "box",
+        "title": "What is inside the kraft box",
+        "body": "Four daily shapes: Flat Turner, Angled Wok Spatula, Slotted Spoon, and Deep Ladle packed in an unbranded kraft box with a printed wood-care card. No heavy countertop crock included."
+      },
+      {
+        "id": "ftc",
+        "title": "Pre-order & FTC 30-day rule protection",
+        "body": "We publish an explicit 6-8 week ocean-freight window upfront. If production or transit slips past that window, you receive immediate email notice, a revised date, and 1-click free cancellation."
+      },
+      {
+        "id": "care",
+        "title": "Care & mineral-oil finish",
+        "body": "Conditioned solely with food-grade mineral oil (zero polyurethane clearcoat). Wash quickly by hand with warm water, towel dry immediately, never soak, and keep out of the dishwasher."
+      }
+    ],
+    "variants": [
+      {
+        "id": "4pc",
+        "badge": "RECOMMENDED",
+        "title": "4-Piece Set",
+        "subtitle": "$49.99 · Light pack",
+        "price": "$49.99",
+        "shopifyVariantId": null
+      },
+      {
+        "id": "6pc",
+        "badge": "EXTENDED",
+        "title": "6-Piece Set",
+        "subtitle": "$59.99 · Batch option",
+        "price": "$59.99",
+        "shopifyVariantId": null
+      }
+    ],
+    "disclosures": {
+      "preorder": {
+        "badge": "BATCH 01 PRE-ORDER · $0 TODAY",
+        "priceContext": "pay $0 today · ships in 6-8 weeks",
+        "ctaLabel": "Reserve Batch 1 ($0 charged today)",
+        "mobileCta": "Reserve ($0)",
+        "mobileSub": "$0 today · 6-8 wks",
+        "title": "Shopify Payment Mandate (Mode A)",
+        "body": "Your card is vaulted securely with $0 charged today and billed {PRICE} only when Batch 1 clears quality inspection and ships. Estimated delivery: 6-8 weeks from Batch 1 close. Cancel free in 1 click anytime."
+      },
+      "waitlist": {
+        "badge": "WAITLIST OPEN · NO CARD NEEDED",
+        "priceContext": "target launch price · free spot",
+        "ctaLabel": "Join Batch 1 waitlist",
+        "mobileCta": "Join waitlist",
+        "mobileSub": "no card needed",
+        "title": "Waitlist Disclosure (Mode B)",
+        "body": "Leaving your email holds priority access for Batch 1 with no card required and zero obligation. Expected production and delivery window is 6-8 weeks once Batch 1 opens."
+      },
+      "direct": {
+        "badge": "TRACK 1 DIRECT SHIP · 7-12 DAYS",
+        "priceContext": "ships in 7-12 business days",
+        "ctaLabel": "Order {SET} ({PRICE})",
+        "mobileCta": "Order now",
+        "mobileSub": "7-12 days ship",
+        "title": "Direct Shipping Disclosure (Mode C, Track 1)",
+        "body": "Activate Track 1 direct fulfillment once supplier single-unit landed cost is verified at or below $15-$16. Ships in 7-12 business days with a 30-day return window."
+      }
+    }
+  },
+  "gallery": [
+    {
+      "id": "hero-set",
+      "src": "/images/hero-acacia-set.jpg",
+      "alt": "Four solid small-leaf acacia utensils laid out on a honed marble counter",
+      "shortLabel": "Full Set",
+      "label": "4-Piece Daily Set",
+      "caption": "Flat Turner, Angled Wok Spatula, Slotted Spoon & Deep Ladle"
+    },
+    {
+      "id": "macro-oil",
+      "src": "/images/macro-oil-water.jpg",
+      "alt": "Water droplets beading on solid acacia finished with food-grade mineral oil",
+      "shortLabel": "Oil Grain",
+      "label": "Mineral-Oil Barrier",
+      "caption": "Beads water naturally without synthetic polyurethane lacquer"
+    },
+    {
+      "id": "turner-crop",
+      "src": "/images/piece-01-turner.jpg",
+      "alt": "Close-up of Flat Turner solid acacia blade",
+      "shortLabel": "Turner",
+      "label": "Flat Turner",
+      "caption": "Tapered leading edge glides cleanly under eggs & fillets"
+    },
+    {
+      "id": "ladle-crop",
+      "src": "/images/piece-04-ladle.jpg",
+      "alt": "Close-up of Deep Ladle carved from solid acacia wood",
+      "shortLabel": "Ladle",
+      "label": "Deep Ladle",
+      "caption": "Carved deep bowl serves stocks and stews without pot clatter"
+    }
+  ],
+  "showcaseSection": {
+    "wordmarkLead": "ACACIA",
+    "wordmarkAccent": "KITCHEN",
+    "subhead": "Every shape earned its place on the stove. Zero filler spoons, zero bulky holder crocks driving up parcel weight.",
+    "countLabel": "4 CORE TOOLS / SAMPLE SPECS PENDING",
+    "cards": [
+      {
+        "num": "01",
+        "tag": "FLIPPING",
+        "name": "Flat Turner",
+        "image": "/images/piece-01-turner.jpg",
+        "role": "Slides under eggs, pancakes, and fish fillets without scraping non-stick coatings.",
+        "spec": "SPECS: PENDING NCC SAMPLE"
+      },
+      {
+        "num": "02",
+        "tag": "STIR-FRY",
+        "name": "Angled Wok Spatula",
+        "image": "/images/piece-02-angled.jpg",
+        "role": "Beveled corner sweeps curved skillet walls cleanly for high-heat sautés.",
+        "spec": "SPECS: PENDING NCC SAMPLE"
+      },
+      {
+        "num": "03",
+        "tag": "DRAINING",
+        "name": "Slotted Spoon",
+        "image": "/images/piece-03-slotted.jpg",
+        "role": "Cleanly carved drainage slots lift pasta, dumplings, and blanched greens.",
+        "spec": "SPECS: PENDING NCC SAMPLE"
+      },
+      {
+        "num": "04",
+        "tag": "SERVING",
+        "name": "Deep Ladle",
+        "image": "/images/piece-04-ladle.jpg",
+        "role": "Balanced bowl depth serves broths, stews, and sauces without pot clatter.",
+        "spec": "SPECS: PENDING NCC SAMPLE"
+      }
+    ]
+  },
+  "comparisonSection": {
+    "beforeSrc": "/images/macro-raw-dry.jpg",
+    "afterSrc": "/images/macro-oil-water.jpg",
+    "beforeAlt": "Unfinished raw dry wood grain without mineral-oil conditioning",
+    "afterAlt": "Food-grade mineral-oil acacia surface beading clear water droplets",
+    "beforeLabel": "Raw dry wood",
+    "afterLabel": "Mineral-oil finish",
+    "sliderCaption": "DRAG DIVIDER OR PRESS LEFT/RIGHT KEYS TO COMPARE DRY WOOD VS. OIL BARRIER",
+    "eyebrow": "MATERIAL HONESTY / ZERO GLOSS VARNISH",
+    "headlinePrefix": "Why home cooks swap out",
+    "headlineItalic": "flaking",
+    "headlineSuffix": "plastic tools",
+    "body": "Hot skillets curl nylon turner tips, while cheap glossy lacquer peels in simmering sauce. Solid single-piece acacia conditioned with mineral oil holds firm and stays gentle on pans.",
+    "leftTitle": "Plastic & lacquer",
+    "leftBullets": [
+      "Nylon rims soften and fray on high heat.",
+      "Synthetic PU clearcoat chips into stews.",
+      "Two-piece glued handles wobble over time."
+    ],
+    "rightTitle": "Oiled solid acacia",
+    "rightBullets": [
+      "Dense hardwood resists stovetop warping.",
+      "Rubbed solely with food-grade mineral oil.",
+      "Smooth bevels protect non-stick cookware."
+    ]
+  },
+  "ftcTimeline": {
+    "eyebrow": "TRANSPARENT BATCH TEST",
+    "headlinePrefix": "How Batch 1 Pre-Order & the",
+    "headlineItalic": "FTC 30-Day Rule work",
+    "subPreorder": "We validate kitchen demand before importing full factory stock, so charge timing, minimums, and cancellation rights stay crystal clear.",
+    "subWaitlist": "Zero-friction waitlist checks demand before placing factory inventory orders, with estimated 6-8 week shipping windows stated upfront.",
+    "steps": [
+      {
+        "num": "01",
+        "titlePreorder": "Reserve at $0 today",
+        "titleWaitlist": "Leave your email only",
+        "bodyPreorder": "Card stored securely via Shopify Payment Mandate with $0 collected upfront until Batch 1 passes QC.",
+        "bodyWaitlist": "Zero card input or hold required. Get first notice when Batch 1 inventory opens."
+      },
+      {
+        "num": "02",
+        "titlePreorder": "14-day Batch 1 demand target",
+        "bodyPreorder": "Production moves forward only when we hit [Target: 100-120 reservations in 14 days]. Miss target = instant $0 cancel."
+      },
+      {
+        "num": "03",
+        "titlePreorder": "Ship in 6-8 weeks (FTC protected)",
+        "bodyPreorder": "Estimated delivery: 6-8 weeks from Batch 1 close [DD/MM/YYYY]. Any delay gets immediate notice + 1-click free cancel."
+      }
+    ]
+  },
+  "careSection": {
+    "headline": "Four simple habits for solid wood",
+    "tag": "NO DISHWASHER · NO SOAKING",
+    "items": [
+      { "icon": "droplets", "title": "Hand wash warm", "desc": "Rinse quickly with warm water and mild dish soap after cooking." },
+      { "icon": "package", "title": "Never soak", "desc": "Keep out of standing sink water and skip the dishwasher cycle." },
+      { "icon": "shield", "title": "Towel dry promptly", "desc": "Wipe dry with linen and stand upright to air-dry evenly." },
+      { "icon": "flame", "title": "Re-oil monthly", "desc": "Buff a thin drop of food-grade mineral oil whenever matte." }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "1. When is my card charged for Batch 1 pre-orders?",
+      "a": "In Charge-Later Pre-Order mode, $0 is charged when you reserve. Your payment method is stored via Shopify Payment Mandate and billed only when Batch 1 clears quality inspection and ships."
+    },
+    {
+      "q": "2. What happens if Batch 1 misses minimum orders or ships late?",
+      "a": "If our 14-day demand check misses the minimum batch count, all reservations cancel automatically at $0 cost. If ocean freight delays past 6-8 weeks, you receive immediate email notice with a revised date and 1-click free cancellation per the FTC 30-Day Rule."
+    },
+    {
+      "q": "3. Can I put these acacia utensils in the dishwasher?",
+      "a": "No. Prolonged dishwasher heat and soaking swell wood fibers and cause cracking. Quick warm hand-washing and immediate towel drying keep solid acacia smooth."
+    },
+    {
+      "q": "4. Is there polyurethane varnish or lacquer coating?",
+      "a": "Zero synthetic polyurethane clearcoat. Each utensil is hand-sanded smooth and rubbed exclusively with food-grade mineral oil."
+    },
+    {
+      "q": "5. Why only 4 core utensils without a countertop wooden crock?",
+      "a": "Skipping the bulky crock keeps parcel weight low, eliminates cracked holders in transit, and puts your budget directly into solid wood quality."
+    }
+  ]
+}
